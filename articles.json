@@ -1,0 +1,140 @@
+[
+  {
+    "id": "1",
+    "title": {
+      "en": "Artificial Intelligence",
+      "ar": "الذكاء الاصطناعي",
+      "fr": "Intelligence Artificielle"
+    },
+    "category": "Technology",
+    "excerpt": {
+      "en": "Artificial intelligence is the simulation of human intelligence processes by computer systems, including learning, reasoning, and self-correction.",
+      "ar": "الذكاء الاصطناعي هو محاكاة عمليات الذكاء البشري بواسطة أنظمة الحاسوب، بما في ذلك التعلم والتفكير والتصحيح الذاتي.",
+      "fr": "L'intelligence artificielle est la simulation des processus d'intelligence humaine par des systèmes informatiques."
+    },
+    "content": {
+      "en": "Artificial intelligence (AI) is the intelligence of computer-controlled robots or software. It is also the academic field of study associated with AI. Major AI researchers and textbooks describe AI as the study and design of intelligent agents, where an intelligent agent is a system that perceives its environment and takes actions that maximize its chances of success. The term 'artificial intelligence' is applied when a machine mimics cognitive functions that humans associate with learning and problem solving.",
+      "ar": "الذكاء الاصطناعي يشمل العديد من التطبيقات مثل معالجة اللغة الطبيعية، الرؤية الحاسوبية، والروبوتات. يساهم بشكل كبير في تطور التكنولوجيا الحديثة والتطبيقات الذكية.",
+      "fr": "L'IA comprend des branches telles que l'apprentissage automatique, le traitement du langage naturel, et la vision par ordinateur. Elle révolutionne plusieurs domaines comme la santé, l'éducation et le commerce."
+    },
+    "views": 4821,
+    "date": "2024-03-10",
+    "author": "Akram Goulahsen",
+    "createdAt": "2024-03-10T10:00:00Z"
+  },
+  {
+    "id": "2",
+    "title": {
+      "en": "Morocco",
+      "ar": "المغرب",
+      "fr": "Maroc"
+    },
+    "category": "Geography",
+    "excerpt": {
+      "en": "Morocco is a country in North Africa, known for its rich history, diverse culture, and stunning landscapes from the Atlas Mountains to the Sahara.",
+      "ar": "المغرب دولة تقع في شمال أفريقيا، تشتهر بتاريخها العريق وثقافتها المتنوعة.",
+      "fr": "Le Maroc est un pays d'Afrique du Nord, connu pour son histoire riche et ses paysages variés."
+    },
+    "content": {
+      "en": "Morocco is a North African country that has a long history of trade and cultural exchange. The country's official languages are Arabic and Berber, though French is widely spoken. The capital is Rabat, though Casablanca is the largest city and economic center.",
+      "ar": "يقع المغرب في شمال غرب أفريقيا، ويشتهر بتنوع ثقافته وتراثه الحضاري. يحتوي على معالم تاريخية مهمة مثل فاس ومراكش.",
+      "fr": "Le Maroc possède une richesse culturelle exceptionnelle avec ses médinas historiques, ses kasbahs, et ses oasis. Le pays joue un rôle important dans la région méditerranéenne et africaine."
+    },
+    "views": 7340,
+    "date": "2024-02-28",
+    "author": "Akram Goulahsen",
+    "createdAt": "2024-02-28T12:30:00Z"
+  },
+  {
+    "id": "3",
+    "title": {
+      "en": "Cybersecurity",
+      "ar": "الأمن السيبراني",
+      "fr": "Cybersécurité"
+    },
+    "category": "Technology",
+    "excerpt": {
+      "en": "Cybersecurity encompasses the practices and technologies designed to protect systems, networks, and data from digital attacks and unauthorized access.",
+      "ar": "الأمن السيبراني يشمل الممارسات والتقنيات لحماية الأنظمة والشبكات من الهجمات الرقمية.",
+      "fr": "La cybersécurité englobe les pratiques et technologies pour protéger les systèmes des attaques numériques."
+    },
+    "content": {
+      "en": "Cybersecurity is the practice of protecting systems, networks, and programs from digital attacks. These cyberattacks are usually aimed at accessing, changing, or destroying sensitive information, extorting money from users, or interrupting normal business processes.",
+      "ar": "تتطلب الأمن السيبراني جهود منظمة وتعاون بين الحكومات والقطاع الخاص والأفراد لحماية البيانات الشخصية والمؤسسية.",
+      "fr": "Les professionnels de la cybersécurité utilisent des outils comme les pare-feu, le chiffrement, et les systèmes de détection des intrusions pour protéger les données."
+    },
+    "views": 3102,
+    "date": "2024-03-05",
+    "author": "Akram Goulahsen",
+    "createdAt": "2024-03-05T14:15:00Z"
+  },
+  {
+    "id": "4",
+    "title": {
+      "en": "Quantum Physics",
+      "ar": "الفيزياء الكمية",
+      "fr": "Physique Quantique"
+    },
+    "category": "Science",
+    "excerpt": {
+      "en": "Quantum physics is the branch of physics that studies phenomena at the atomic and subatomic level, revealing a world governed by probability and uncertainty.",
+      "ar": "الفيزياء الكمية فرع يدرس الظواهر على المستوى الذري ودون الذري.",
+      "fr": "La physique quantique étudie les phénomènes à l'échelle atomique et subatomique."
+    },
+    "content": {
+      "en": "Quantum mechanics describes the behavior of matter and energy at the atomic and subatomic levels. It challenges our everyday intuitions about how the world works, introducing concepts like superposition and entanglement.",
+      "ar": "تعتبر الفيزياء الكمية من أهم الإنجازات العلمية في القرن العشرين، وقد غيرت فهمنا للكون بشكل جذري.",
+      "fr": "La mécanique quantique a révolutionné notre compréhension de la nature et a conduit à de nombreuses applications technologiques modernes."
+    },
+    "views": 1540,
+    "date": "2024-03-01",
+    "author": "Akram Goulahsen",
+    "createdAt": "2024-03-01T09:45:00Z"
+  },
+  {
+    "id": "5",
+    "title": {
+      "en": "Islamic History",
+      "ar": "التاريخ الإسلامي",
+      "fr": "Histoire Islamique"
+    },
+    "category": "History",
+    "excerpt": {
+      "en": "Islamic history spans over 1400 years of civilization, science, art, and culture that shaped much of the modern world.",
+      "ar": "التاريخ الإسلامي يمتد لأكثر من ١٤٠٠ سنة من الحضارة والإبداع.",
+      "fr": "L'histoire islamique s'étend sur plus de 1400 ans de civilisation et de culture."
+    },
+    "content": {
+      "en": "The Islamic civilization has contributed significantly to world history through advances in mathematics, astronomy, medicine, and philosophy. Major centers of learning like Baghdad and Al-Azhar University were hubs of intellectual activity.",
+      "ar": "أسهم الحضارة الإسلامية بشكل كبير في تطور العلوم والفنون عبر القرون. كانت بغداد والقاهرة مراكز حضارية مهمة.",
+      "fr": "La civilisation islamique a préservé et développé le savoir antique tout en créant de nouvelles branches du savoir qui ont influencé la Renaissance européenne."
+    },
+    "views": 5670,
+    "date": "2024-02-20",
+    "author": "Akram Goulahsen",
+    "createdAt": "2024-02-20T11:20:00Z"
+  },
+  {
+    "id": "6",
+    "title": {
+      "en": "Programming",
+      "ar": "البرمجة",
+      "fr": "Programmation"
+    },
+    "category": "Technology",
+    "excerpt": {
+      "en": "Programming is the process of writing instructions that a computer follows to perform specific tasks, forming the foundation of all modern software.",
+      "ar": "البرمجة هي عملية كتابة التعليمات التي يتبعها الكمبيوتر لأداء المهام.",
+      "fr": "La programmation est le processus d'écriture d'instructions qu'un ordinateur suit pour effectuer des tâches."
+    },
+    "content": {
+      "en": "Programming involves writing code in various programming languages to create software applications. There are many programming paradigms such as object-oriented, functional, and procedural programming.",
+      "ar": "تتنوع لغات البرمجة بين لغات عالية المستوى ولغات منخفضة المستوى، وكل منها لها استخدامات محددة.",
+      "fr": "Les programmeurs utilisent des outils et des frameworks pour développer des applications efficaces et maintenables. La programmation est une compétence clé dans l'économie numérique."
+    },
+    "views": 2890,
+    "date": "2024-03-08",
+    "author": "Akram Goulahsen",
+    "createdAt": "2024-03-08T15:50:00Z"
+  }
+]
